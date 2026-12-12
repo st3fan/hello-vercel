@@ -1,0 +1,7 @@
+services:
+  web:
+    command: npm run start -- --port $PORT
+    port: 3000
+    health: /
+    portal:
+      title: DNS Explorer

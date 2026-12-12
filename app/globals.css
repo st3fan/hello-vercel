@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #f8f9fb;
+  --foreground: #202633;
+  --card: #ffffff;
+  --muted: #eef0f4;
+  --muted-foreground: #687181;
+  --border: #e3e6ec;
+  --input: #d8dde6;
+  --primary: #4658c9;
+  --primary-foreground: #ffffff;
+  --ring: #6878d7;
+  --success: #258366;
+  --destructive: #b8463a;
+}
+
+.dark {
+  --background: #111419;
+  --foreground: #e1e5ed;
+  --card: #191d25;
+  --muted: #242a35;
+  --muted-foreground: #929dad;
+  --border: #2a303c;
+  --input: #343d4d;
+  --primary: #9aa7ff;
+  --primary-foreground: #161b3a;
+  --ring: #9aa7ff;
+  --success: #6fc4a4;
+  --destructive: #f49b8e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-destructive: var(--destructive);
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+button:not(:disabled),
+a {
+  cursor: pointer;
+}
+::selection {
+  background: #8491e84d;
+}
